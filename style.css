@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;700&family=Raleway:wght@300;400;700");
+
+body {
+background-color: #92B9BA;
+font-family: 'Poppins', sans-serif;
+font-size: 16px;
+line-height: 1.5;
+color: #391B24;
+text-align: center;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+}
+
+h1, h2, h3 {
+font-family: 'Raleway', sans-serif;
+color: #391B24;
+}
+
+section {
+background-color: #FAFAFA;
+padding: 10px;
+margin: 10px 0;
+border-radius: 5px;
+}
+
+a {
+color: #391B24;
+text-decoration: none;
+}
+
+a:hover {
+color: #DE7B60;
+}
+
+.container{
+max-width: 500px;
+margin: 0 auto;
+padding: 20px;
+}
+
+.card{
+background-color: #F0F8EF;
+padding: 30px;
+border-radius: 10px;
+}
+
+.img-circle{
+width: 150px;
+height: 150px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.list-inline{
+list-style: none;
+padding: 0;
+display: flex;
+gap: 10px;
+justify-content: center;
+}
+@media (max-width: 576px) {
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .img-circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .list-inline {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+}
